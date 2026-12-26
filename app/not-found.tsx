@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function NotFound(){return <section className="section-block"><span className="eyebrow">404 / NOT FOUND</span><h1 style={{fontSize:"clamp(65px,9vw,120px)",lineHeight:.9,letterSpacing:"-.09em"}}>This piece<br/><em>is elsewhere.</em></h1><p style={{color:"#777",margin:"25px 0"}}>The page you are looking for does not exist or is no longer available.</p><Link className="button button-dark" href="/shop">RETURN TO SHOP ↗</Link></section>}
